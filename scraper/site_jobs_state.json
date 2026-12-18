@@ -1,5 +1,23 @@
 [
   {
+    "role": "Included VC - changing the face of venture capital",
+    "company": "Included VC",
+    "company_type": "Other",
+    "type": "Event",
+    "category": "Women in Quant Finance",
+    "women_focused": "Yes",
+    "new_grad": "No",
+    "pay": "",
+    "location": "",
+    "description": "Included VC is on a mission to increase diversity in venture capital",
+    "requirements": "",
+    "source_url": "https://www.included.vc/",
+    "date_posted": "2026-12-18",
+    "date_scraped": "2026-12-18",
+    "first_seen": "2026-12-18",
+    "slug": "included-vc-included-vc-changing-the-face-of-venture-capital-0e5d1d22"
+  },
+  {
     "role": "Core Data Engineer",
     "company": "Flow Traders",
     "company_type": "Market Makers",
@@ -2644,24 +2662,6 @@
     "date_scraped": "2026-12-18",
     "first_seen": "2026-09-29",
     "slug": "coinbase-machine-learning-engineer-intern-12098b1f"
-  },
-  {
-    "role": "Software Engineer Intern",
-    "company": "Coinbase",
-    "company_type": "Crypto Trading Firms",
-    "type": "Internship",
-    "category": "Quantitative Development",
-    "women_focused": "No",
-    "new_grad": "No",
-    "pay": "$100",
-    "location": "Hybrid - San Francisco, CA",
-    "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. This is a 12-week internship during summer 2027. You'll join Coinbase as a software engineer intern and help build the next generation of crypto-forward products and features. You'll solve large-scale, complex technical problems at the intersection of web-scale applications and blockchain technology, shipping real code that impacts millions of users. During the application process, you'll select your preferred team from the groups below. Your application will be primarily considered for your selected team in the specified location. Following the hybrid internship, any full-time return opportunity would be remote-first. Write high-quality, well-tested code that ships to production and directly impacts Coinbase customers. Collaborate with engineers, designers, and product managers to turn technical and product vision into delivered features. Participate in code reviews, providing and receiving feedback that raises the quality bar for your team. Own a defined project end-to-end, from scoping through implementation and launch, within your 12-week internship. Learn and apply crypto and blockchain domain concepts to real engineering problems in a production environment.",
-    "requirements": "Demonstrates the ability to responsibly use generative AI tools and copilots (e.g., LibreChat, Gemini, Glean) in daily workflows, continuously learn as tools evolve, and apply human\u2011in\u2011the\u2011loop practices to deliver business\u2011ready outputs and drive measurable improvements in efficiency, cost, and quality. | Programming experience in any language (academic, personal projects, or professional). | Demonstrated ability to break down ambiguous problems into concrete implementation steps. | Familiarity with at least one of: web development, mobile development, backend systems, or infrastructure. | Utilize generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.",
-    "source_url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
-    "date_posted": "2026-09-08",
-    "date_scraped": "2026-12-18",
-    "first_seen": "2026-09-29",
-    "slug": "coinbase-software-engineer-intern-ab8ea388"
   },
   {
     "role": "Senior Market Data Engineer",
