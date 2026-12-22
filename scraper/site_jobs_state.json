@@ -1,5 +1,23 @@
 [
   {
+    "role": "Software Engineer, Macro Middle Office",
+    "company": "Point72",
+    "company_type": "Quantitative Hedge Funds",
+    "type": "Full-Time",
+    "category": "Quantitative Development",
+    "women_focused": "No",
+    "new_grad": "No",
+    "pay": "",
+    "location": "India",
+    "description": "",
+    "requirements": "",
+    "source_url": "https://boards.greenhouse.io/point72/jobs/8605296002?gh_jid=8605296002",
+    "date_posted": "2026-08-21",
+    "date_scraped": "2026-12-22",
+    "first_seen": "2026-12-22",
+    "slug": "point72-software-engineer-macro-middle-office-49214c9b"
+  },
+  {
     "role": "Senior Data Engineer, Proprietary Research",
     "company": "Point72",
     "company_type": "Quantitative Hedge Funds",
@@ -574,24 +592,6 @@
     "date_scraped": "2026-12-22",
     "first_seen": "2026-12-08",
     "slug": "coinbase-senior-software-engineer-15313240"
-  },
-  {
-    "role": "Software Engineer",
-    "company": "Coinbase",
-    "company_type": "Crypto Trading Firms",
-    "type": "Full-Time",
-    "category": "Quantitative Development",
-    "women_focused": "No",
-    "new_grad": "No",
-    "pay": "$128,775",
-    "location": "Remote - USA",
-    "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. We're hiring a Software Engineer to join the VM Platform team, which owns Coinbase's AI-firstvulnerability management platform across detection, triage, prioritization, and remediation.This is an engineering role embedded in security, not a traditional vulnerability managementor GRC position: you'll write production Go and Python code daily to build the correlationengine, automated remediation pipelines, and LLM-driven triage agents that assess Coinbase'sexposure to every critical vulnerability as soon as it is published. You'll work across thefull stack, from LangGraph agent orchestration to Snowflake-backed reporting, and partnerdirectly with engineering teams to drive measurable risk reduction. * Build and extend AI-powered pipelines that ingest vulnerability intelligence, assess Coinbase's exposure using LLMs, and automatically engage the right teams when impact is confirmed* Develop LangGraph-based LLM agents for web research, exploitability assessment, and automated triage, including prompt engineering, agent orchestration, and output validation* Design the correlation engine that maps new vulnerabilities to Coinbase assets, system owners, and live exposure* Run data-driven remediation campaigns and use Snowflake and Looker to measure program effectiveness and report risk to engineering leadership* Partner with engineering teams to confirm impact, agree remediation paths, and close critical findings within agreed service levels",
-    "requirements": "* 3+ years in security engineering, application security, or a related domain, with hands-on production experience shipping services in Go or Python* Hands-on experience building with LLMs: prompt engineering, agent frameworks such as LangGraph or LangChain, output parsing, and evaluation* Working knowledge of vulnerability management fundamentals, including CVE triage, CVSS and EPSS scoring, and exploit maturity assessment* Demonstrated success taking a project from an undefined problem to a shipped, measured outcome* Experience communicating risk-based prioritization to engineering partners, with concrete examples of decisions your analysis drove* Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.",
-    "source_url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
-    "date_posted": "2026-12-04",
-    "date_scraped": "2026-12-22",
-    "first_seen": "2026-12-04",
-    "slug": "coinbase-software-engineer-0aba5b22"
   },
   {
     "role": "Trading Systems Configuration Engineer / Product Specialist, Middle & Back Office",
@@ -3492,24 +3492,6 @@
     "slug": "imc-trading-software-engineer-java-01d57614"
   },
   {
-    "role": "Software Engineer, Macro Middle Office Technology",
-    "company": "Point72",
-    "company_type": "Quantitative Hedge Funds",
-    "type": "Full-Time",
-    "category": "Quantitative Development",
-    "women_focused": "No",
-    "new_grad": "No",
-    "pay": "",
-    "location": "India",
-    "description": "A Career with Point72's Technology Team As Point72 reimagines the future of investing, our Technology team is constantly evolving our firm\u2019s IT infrastructure and engineering capabilities, positioning us at the forefront of a rapidly evolving technology landscape. We\u2019re a team of experts who experiment and work to discover new ways to harness open-source solutions, modern cloud architectures, and sophisticated Artificial Intelligence (AI) solutions, while embracing enterprise agile methodologies. Our commitment to building and innovating in the AI space provides the framework intended to drive smarter decision making and enhance how we build and operate our platforms and applications. As a member of Point72\u2019s Technology team, we encourage and support your professional development from day one\u2014helping you advance your technical skills, contribute innovative ideas, and satisfy your own intellectual curiosity\u2014all while delivering real business impact for our multi-billion-dollar global business. \u2022 Develop and support software that keeps trade processing, position keeping, and downstream workflows accurate and resilient\u2022 Diagnose complex trade, profit and loss, pricing, security reference data, and liquidation issues across production systems\u2022 Improve straight-through trade processing by reducing manual intervention, strengthening controls, and automating recurring operational tasks\u2022 Partner with trading, operations, and technology teams to understand workflow gaps and deliver practical engineering solutions\u2022 Monitor application health, data quality, and processing status to identify issues before they affect business users\u2022 Build tools and enhancements that simplify investigations, accelerate issue resolution, and improve transparency across post-trade processes\u2022 Contribute to incident analysis by identifying root causes, documenting findings, and implementing durable fixes\u2022 Modernize existing applications and data flows to improve scalability, maintainability, and reliability for the Macro business\u2022 Collaborate with global engineering teams to deliver changes safely across development, testing, and production environments",
-    "requirements": "",
-    "source_url": "https://boards.greenhouse.io/point72/jobs/8794052002?gh_jid=8794052002",
-    "date_posted": "2026-09-16",
-    "date_scraped": "2026-12-22",
-    "first_seen": "2026-09-16",
-    "slug": "point72-software-engineer-macro-middle-office-technology-1d451c70"
-  },
-  {
     "role": "Software Engineer",
     "company": "Tower Research Capital",
     "company_type": "Proprietary Trading Firms",
@@ -3634,24 +3616,6 @@
     "date_scraped": "2026-12-22",
     "first_seen": "2026-09-09",
     "slug": "jump-trading-campus-c-software-engineer-intern-5cd4acca"
-  },
-  {
-    "role": "Campus Python Software Engineer (Intern)",
-    "company": "Jump Trading",
-    "company_type": "Proprietary Trading Firms",
-    "type": "Internship",
-    "category": "Quantitative Development",
-    "women_focused": "No",
-    "new_grad": "No",
-    "pay": "",
-    "location": "Hong Kong; Shanghai",
-    "description": "Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets. Our culture is unique. Constant innovation requires fearlessness, creativity, intellectual honesty, and a relentless competitive streak. We believe in winning together and unlocking unique individual talent by incentivizing collaboration and mutual respect. At Jump, research outcomes drive more than superior risk adjusted returns. We design, develop, and deploy technologies that change our world, fund start-ups across industries, and partner with leading global research organizations and universities to solve problems. Core Development is a global team of technologists who architect, build and maintain our world-class trading platform. From optimizing our core trading engine to building custom hardware, we leverage software and hardware engineering, data science and research, to deliver the infrastructure and tools that drive our trading and business needs.-------------------------------*Candidates should be interested in working in one of our APAC offices for their full-time job after graduation.------------------------------- Our APAC Python team sits at the intersection of trading and technology \u2014 we build data pipelines, post-trade infrastructure, analytics platforms, and middle-office systems that the business relies on every day. You'll work on problems that matter, ship code that runs in production, and collaborate directly with trading desks, operations, and research teams across the firm.",
-    "requirements": "Bachelor's degree in Computer Science, Computer Engineering, or a related field | Proficient in Python with hands-on experience building and maintaining production systems | Comfortable working on Linux \u2014 command line, debugging, and bare-metal environments | Strong fundamentals in data structures, algorithms, and system design | Solid debugging skills and the ability to navigate unfamiliar codebases quickly",
-    "source_url": "https://www.jumptrading.com/hr/job?gh_jid=8027923",
-    "date_posted": "2026-09-03",
-    "date_scraped": "2026-12-22",
-    "first_seen": "2026-09-09",
-    "slug": "jump-trading-campus-python-software-engineer-intern-bc090a2f"
   },
   {
     "role": "Junior Quantitative Researcher - Deep Learning (Time Series)",
@@ -5722,24 +5686,6 @@
     "date_scraped": "2026-12-22",
     "first_seen": "2026-08-11",
     "slug": "point72-software-engineer-risk-technology-71bc2f00"
-  },
-  {
-    "role": "Software Engineer (.NET), Macro Middle Office",
-    "company": "Point72",
-    "company_type": "Quantitative Hedge Funds",
-    "type": "Full-Time",
-    "category": "Quantitative Development",
-    "women_focused": "No",
-    "new_grad": "No",
-    "pay": "",
-    "location": "Bengaluru, India",
-    "description": "",
-    "requirements": "",
-    "source_url": "https://boards.greenhouse.io/point72/jobs/8428205002?gh_jid=8428205002",
-    "date_posted": "2026-05-21",
-    "date_scraped": "2026-12-22",
-    "first_seen": "2026-08-11",
-    "slug": "point72-software-engineer-net-macro-middle-office-d57223c4"
   },
   {
     "role": "Quantitative Developer - Systematic",
