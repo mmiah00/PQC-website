@@ -1,5 +1,23 @@
 [
   {
+    "role": "Software Engineer",
+    "company": "Schonfeld",
+    "company_type": "Quantitative Hedge Funds",
+    "type": "Full-Time",
+    "category": "Quantitative Development",
+    "women_focused": "No",
+    "new_grad": "No",
+    "pay": "$120,000.00",
+    "location": "Miami, Florida, United States",
+    "description": "As a Software Developer at Schonfeld, you will use modern C++ to build the high-performance, low-latency applications that support our investment businesses. You\u2019ll work close to the business, partnering directly with quantitative PMs and investment professionals to turn their requirements into fast, reliable production systems that you own from design through deployment. You\u2019ll also help architect and operate the platform these applications run on, continually profiling and tuning for latency and throughput. We believe diverse backgrounds and voices spark better ideas and more resilient systems, so you\u2019ll join an inclusive culture where every perspective counts.",
+    "requirements": "3+ years of professional software development experience | Hands-on with modern C++ development | Hands-on with Python development | Experience with enterprise technology standards like Kafka | Proficiency with database solutions like Postgres | Proficient in API design, versioning, and OpenAPI/Swagger documentation | Comfortable collaborating directly with traders, quants, and data scientists",
+    "source_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8430252",
+    "date_posted": "2026-12-01",
+    "date_scraped": "2026-12-28",
+    "first_seen": "2026-12-28",
+    "slug": "schonfeld-software-engineer-d576ccc0"
+  },
+  {
     "role": "Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale",
     "company": "ION Group",
     "company_type": "Financial Technology Companies",
@@ -898,24 +916,6 @@
     "date_scraped": "2026-12-28",
     "first_seen": "2026-12-02",
     "slug": "imc-trading-2027-launchpad-software-engineer-program-26262cbb"
-  },
-  {
-    "role": "Engineering - Quant Research Development - PI Analytics- Analyst",
-    "company": "AQR Capital Management",
-    "company_type": "Quantitative Hedge Funds",
-    "type": "Full-Time",
-    "category": "Quantitative Research",
-    "women_focused": "No",
-    "new_grad": "No",
-    "pay": "",
-    "location": "Bengaluru",
-    "description": "",
-    "requirements": "Take ownership of your work and follow through on commitments | Naturally collaborative, thoughtful, and effective in a team-oriented environment | Hard-working, curious, and eager to learn in a fast-paced setting | Committed to intellectual integrity, transparency, and openness",
-    "source_url": "https://careers.aqr.com/jobs?gh_jid=8432928&gh_jid=8432928",
-    "date_posted": "2026-12-01",
-    "date_scraped": "2026-12-28",
-    "first_seen": "2026-12-02",
-    "slug": "aqr-capital-management-engineering-quant-research-development-pi-analy-dd9b804c"
   },
   {
     "role": "Software Engineer - Data",
@@ -4390,24 +4390,6 @@
     "date_scraped": "2026-12-28",
     "first_seen": "2026-08-11",
     "slug": "imc-trading-equity-options-volatility-trader-8227528f"
-  },
-  {
-    "role": "Machine Learning Engineer",
-    "company": "IMC Trading",
-    "company_type": "Proprietary Trading Firms",
-    "type": "Full-Time",
-    "category": "Quantitative Development",
-    "women_focused": "No",
-    "new_grad": "No",
-    "pay": "",
-    "location": "Amsterdam, Netherlands",
-    "description": "Machine Learning Engineers at IMC play a pivotal role in building the systems that drive training and deployment of large-scale ML models across IMC's global operations. They collaborate with quantitative researchers, hardware specialists and software engineers to build robust systems that get the most out of GPU acceleration, distributed computing and the broader open-source ML ecosystem. ML Engineers' work directly shapes how fast we can experiment, iterate and deploy, accelerating the cycle that turns a research idea into a live trading strategy. This is a unique opportunity to solve problems at the intersection of advanced machine learning and trading, where your contributions will shape the future of IMC's technology and trading capabilities. As a team, our Machine Learning Engineers broadly work across two areas: ML Research Engineering, focused on the systems and frameworks researchers use to train, evaluate and iterate on models at scale; and ML Performance Engineering, focused on making ML workloads execute as efficiently as possible, typically through GPU and low-level systems optimisation. These aren't rigid tracks, and there is overlap between them. You will bring depth of expertise in at least one of these focus areas and collaborate closely with global team members.",
-    "requirements": "",
-    "source_url": "https://job-boards.eu.greenhouse.io/imc/jobs/4567047101",
-    "date_posted": "2025-04-01",
-    "date_scraped": "2026-12-28",
-    "first_seen": "2026-08-11",
-    "slug": "imc-trading-machine-learning-engineer-f3dddd11"
   },
   {
     "role": "Specialist Portfolio Manager",
