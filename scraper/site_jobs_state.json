@@ -1476,24 +1476,6 @@
     "slug": "akuna-capital-d1-quantitative-researcher-82be1760"
   },
   {
-    "role": "Post-Training Research Scientist - Forecasting and Reasoning",
-    "company": "Point72",
-    "company_type": "Quantitative Hedge Funds",
-    "type": "Full-Time",
-    "category": "Quantitative Research",
-    "women_focused": "No",
-    "new_grad": "No",
-    "pay": "",
-    "location": "New York",
-    "description": "POST-TRAINING RESEARCH SCIENTIST - FORECASTING AND REASONING We develop and use LLMs for forecasting and decision-making in financial markets. Our research combines structured time series, unstructured information, and computational tools to study how models acquire useful evidence, make calibrated predictions, and revise their beliefs as new information arrives. We rely on proprietary datasets, domain expertise, and real investment applications to evaluate these capabilities. We deal with rich, challenging, noisy, non-stationary data. Our work focuses on advances in training environments, reward design, policy optimization, post-training and evaluation. We are looking for an exceptional post-training research scientist to develop methodologies across environment and state construction, data generation and mixing, training, and evaluation. Working closely with other researchers, you will help shape the research agenda and translate successful methods into production. Specifically, you will: Develop post-training methods for forecasting and reasoning. Design and execute supervised fine-tuning, reinforcement learning, on-policy distillation, and related methods to improve accuracy and calibration. Build environments and task distributions. Construct point-in-time environments combining historical observations, documents, prior predictions, and tools. Define tasks that require information gathering, belief updating, and forecasting across multiple horizons. Develop reward modeling and credit assignment methods, combining verifiable intermediate outcomes, expert supervision, preference data, and delayed feedback. Build efficient, reliable training systems. Collaborate with engineers to develop synchronous and asynchronous learning pipelines on multi-node GPU clusters. Establish rigorous evaluations that measure forecasting accuracy, uncertainty calibration, reasoning quality, robustness, and downstream utility. Design temporal holdouts and controlled ablations that distinguish generalization from leakage, distribution shifts, and evaluator noise. Productionize research. Collaborate with quantitative researchers to identify valuable model capabilities and deploy successful methods into reliable production systems.",
-    "requirements": "",
-    "source_url": "https://boards.greenhouse.io/point72/jobs/8939660002?gh_jid=8939660002",
-    "date_posted": "2026-11-12",
-    "date_scraped": "2026-12-29",
-    "first_seen": "2026-11-12",
-    "slug": "point72-post-training-research-scientist-forecasting-and-reasoning-47e9b36a"
-  },
-  {
     "role": "2027 Software Engineering Intern",
     "company": "Schonfeld",
     "company_type": "Quantitative Hedge Funds",
