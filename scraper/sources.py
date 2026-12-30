@@ -33,7 +33,7 @@ GREENHOUSE_BOARDS = [
     ("Flow Traders", "flowtraders"),
     ("Schonfeld", "schonfeld"),
     ("ExodusPoint", "exoduspoint"),
-    ("Optiver", "optiver"),
+    ("Optiver", "optiverus"),  # "optiver" board is empty; US board is the live one
     ("Simplex Trading", "simplextrading"),
     ("Virtu Financial", "virtu"),
     ("Point72", "point72"),
@@ -52,6 +52,48 @@ GREENHOUSE_BOARDS = [
     ("B2C2", "b2c2"),
     ("Paradigm", "paradigm"),
     ("Oscar Health", "oscar"),
+    # --- added: prop trading / market makers
+    ("XTX Markets", "xtxmarketstechnologies"),
+    ("Chicago Trading Company", "chicagotrading"),
+    ("Geneva Trading", "genevatrading"),
+    ("Mako Trading", "mako"),
+    ("Vatic Labs", "vaticlabs"),
+    # --- added: hedge funds
+    ("Magnetar", "magnetar"),
+    ("Qube Research & Technologies", "quberesearchandtechnologies"),
+    ("GSA Capital", "gsacapital"),
+    ("Crabel", "crabel"),
+    # --- added: crypto
+    ("GSR", "gsrmarkets"),
+    ("Flowdesk", "flowdesk"),
+    ("FalconX", "falconx"),
+    ("Gemini", "gemini"),
+    ("BitGo", "bitgo"),
+    ("Ripple", "ripple"),
+    # --- added: fintech, exchanges, market data
+    ("Robinhood", "robinhood"),
+    ("Clear Street", "clearstreet"),
+    ("Alpaca", "alpaca"),
+    ("Databento", "databento"),
+    ("IEX", "iex"),
+    ("MEMX", "memx"),
+    ("Nasdaq", "nasdaq"),
+    # --- added (tokens found via live apply links, verified against the API)
+    ("Hudson River Trading", "wehrtyou"),
+    ("DRW", "drweng"),
+    ("Headlands Technologies", "headlandstechnologiesllc"),
+    ("Five Rings", "fiveringsllc"),
+    ("Maven Securities", "mavensecuritiesholdingltd"),
+    ("Engineers Gate", "engineersgate"),
+    ("DV Trading", "dvtrading"),
+    ("Xantium", "xantium"),
+    ("Tudor Group", "tudorgroup"),
+    ("BlackEdge Capital", "blackedgecapital"),
+    ("Graham Capital", "grahamcapitalmanagement"),
+    ("Blockchain.com", "blockchain"),
+    ("Chicago Trading Company", "ctccampusboard"),  # campus board; main board is "chicagotrading"
+    ("Virtu Financial", "virturecruitinghidden"),   # extra "Virtu Careers" board; main board is "virtu"
+    ("Verition", "veritiongroupllc"),               # found in the embed on verition.com/open-positions
 ]
 
 # (display name, lever board token)
@@ -64,6 +106,34 @@ LEVER_BOARDS = [
     ("Oliver Wyman", "oliverwyman"),
     ("MetLife", "metlife"),
     ("Compass Lexecon", "compasslexecon"),
+    ("GMO", "gmo"),
+    ("Anchorage Digital", "anchorage"),
+    ("Wintermute", "wintermute-trading"),
+    ("Presto Labs", "prestolabs"),
+    ("K4 Trading", "k4-trading"),
+    ("Valkyrie Trading", "valkyrietrading"),
+    ("Gauntlet", "gauntlet"),
+    ("Crypto.com", "crypto"),
+]
+
+# Companies with no ATS board API, scraped from their own career pages by
+# the adapters in custom_sites.py. (display name, adapter key)
+CUSTOM_SITES = [
+    ("G-Research", "gresearch"),   # https://www.gresearch.com/vacancies/
+    ("Two Sigma", "twosigma"),     # https://careers.twosigma.com/careers/OpenRoles
+]
+
+# (display name, ashby job board name)
+# Ashby public posting API:
+#   https://api.ashbyhq.com/posting-api/job-board/{name}?includeCompensation=true
+ASHBY_BOARDS = [
+    ("Keyrock", "keyrock"),
+    ("Polymarket", "polymarket"),
+    ("Kalshi", "kalshi"),
+    ("BlockTech", "blocktech"),
+    ("Teza Technologies", "teza-technologies"),
+    ("Precharm", "precharm"),
+    ("NumerixS Quant", "numerixs-quant"),
 ]
 
 # Fixed taxonomy for the "Company Type" filter on the Opportunities page.
@@ -128,6 +198,59 @@ COMPANY_TYPES = {
     "Oscar Health": "Insurance Companies",
     # Economic Consulting Firms
     "Compass Lexecon": "Economic Consulting Firms",
+    # --- added companies
+    "Chicago Trading Company": "Proprietary Trading Firms",
+    "Geneva Trading": "Proprietary Trading Firms",
+    "Mako Trading": "Proprietary Trading Firms",
+    "Vatic Labs": "Proprietary Trading Firms",
+    "XTX Markets": "Market Makers",
+    "Magnetar": "Quantitative Hedge Funds",
+    "Qube Research & Technologies": "Quantitative Hedge Funds",
+    "GSA Capital": "Quantitative Hedge Funds",
+    "Crabel": "Quantitative Hedge Funds",
+    "GMO": "Asset Management Firms",
+    "GSR": "Crypto Trading Firms",
+    "Flowdesk": "Crypto Trading Firms",
+    "Keyrock": "Crypto Trading Firms",
+    "FalconX": "Crypto Trading Firms",
+    "Gemini": "Financial Technology Companies",
+    "BitGo": "Financial Technology Companies",
+    "Anchorage Digital": "Financial Technology Companies",
+    "Ripple": "Financial Technology Companies",
+    "Robinhood": "Financial Technology Companies",
+    "Kalshi": "Financial Technology Companies",
+    "Polymarket": "Financial Technology Companies",
+    "Clear Street": "Financial Technology Companies",
+    "Alpaca": "Financial Technology Companies",
+    "Databento": "Financial Data Providers",
+    "IEX": "Exchanges and Clearinghouses",
+    "MEMX": "Exchanges and Clearinghouses",
+    "Nasdaq": "Exchanges and Clearinghouses",
+    "Hudson River Trading": "Proprietary Trading Firms",
+    "DRW": "Proprietary Trading Firms",
+    "Headlands Technologies": "Proprietary Trading Firms",
+    "Five Rings": "Proprietary Trading Firms",
+    "Maven Securities": "Proprietary Trading Firms",
+    "Engineers Gate": "Proprietary Trading Firms",
+    "DV Trading": "Proprietary Trading Firms",
+    "K4 Trading": "Proprietary Trading Firms",
+    "Valkyrie Trading": "Proprietary Trading Firms",
+    "BlockTech": "Proprietary Trading Firms",
+    "Precharm": "Proprietary Trading Firms",
+    "NumerixS Quant": "Proprietary Trading Firms",
+    "Presto Labs": "Market Makers",
+    "Xantium": "Quantitative Hedge Funds",
+    "Tudor Group": "Quantitative Hedge Funds",
+    "BlackEdge Capital": "Quantitative Hedge Funds",
+    "Graham Capital": "Quantitative Hedge Funds",
+    "Teza Technologies": "Quantitative Hedge Funds",
+    "Verition": "Quantitative Hedge Funds",
+    "G-Research": "Quantitative Hedge Funds",
+    "Two Sigma": "Quantitative Hedge Funds",
+    "Wintermute": "Crypto Trading Firms",
+    "Blockchain.com": "Financial Technology Companies",
+    "Crypto.com": "Financial Technology Companies",
+    "Gauntlet": "Financial Technology Companies",
 }
 DEFAULT_COMPANY_TYPE = "Other"
 
@@ -165,6 +288,9 @@ WOMEN_PROGRAM_SOURCES = [
     ("Forte Foundation", "https://www.fortefoundation.org/"),
     ("SEO (Sponsors for Educational Opportunity)", "https://www.seo-usa.org/"),
     ("Included VC", "https://www.included.vc/"),
+    ("Toigo Foundation", "https://toigofoundation.org/"),
+    ("MLT (Management Leadership for Tomorrow)", "https://mlt.org/"),
+    ("Rewriting the Code", "https://rewritingthecode.org/"),
 ]
 
 # Job title / description keywords used to bucket each posting into

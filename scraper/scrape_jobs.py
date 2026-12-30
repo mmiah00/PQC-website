@@ -2,7 +2,8 @@
 """
 PQC quant job & program scraper.
 
-Pulls live postings from public ATS job-board APIs (Greenhouse, Lever)
+Pulls live postings from public ATS job-board APIs (Greenhouse, Lever, Ashby)
+plus a couple of companies' own career pages (custom_sites.py)
 for a configurable list of quant trading / research firms, keeps only
 roles matching quant finance / research / development / trading, tags
 internship vs full-time and women-focused postings, and writes
@@ -28,9 +29,12 @@ from html.parser import HTMLParser
 
 import requests
 
+from custom_sites import CUSTOM_ADAPTERS
 from sources import (
+    ASHBY_BOARDS,
     CATEGORY_KEYWORDS,
     COMPANY_TYPES,
+    CUSTOM_SITES,
     DEFAULT_COMPANY_TYPE,
     DESCRIPTION_HEADINGS,
     EVENT_TITLE_KEYWORDS,
@@ -97,6 +101,18 @@ def fetch_lever_jobs(token):
         log(f"  [lever:{token}] HTTP {resp.status_code}, skipping")
         return []
     return resp.json()
+
+
+def fetch_ashby_jobs(token):
+    url = f"https://api.ashbyhq.com/posting-api/job-board/{token}"
+    resp = requests.get(
+        url, params={"includeCompensation": "true"},
+        headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT,
+    )
+    if resp.status_code != 200:
+        log(f"  [ashby:{token}] HTTP {resp.status_code}, skipping")
+        return []
+    return [j for j in resp.json().get("jobs", []) if j.get("isListed", True)]
 
 
 # ---------------------------------------------------------- html -> blocks
@@ -243,6 +259,11 @@ def lever_posted_date(job):
         return datetime.fromtimestamp(epoch_ms / 1000, tz=timezone.utc).date().isoformat()
     except (TypeError, ValueError, OSError):
         return ""
+
+
+def ashby_posted_date(job):
+    # "publishedAt" looks like "2025-12-04T16:04:53.469+00:00"
+    return (job.get("publishedAt") or "")[:10]
 
 
 def trim(text, limit=MAX_FIELD_CHARS):
@@ -400,6 +421,82 @@ def process_lever_job(company, job):
     )
 
 
+def process_ashby_job(company, job):
+    """Ashby gives a single HTML description blob (like Greenhouse), so reuse
+    the heading heuristic. Compensation, when published, is a ready-made
+    summary string, which beats regex-hunting for it in the body."""
+    title = job.get("title", "").strip()
+    if is_excluded_title(title):
+        return None
+
+    is_event = is_event_title(title)
+    company_type = COMPANY_TYPES.get(company, DEFAULT_COMPANY_TYPE)
+    category = classify_category(title, company_type=company_type)
+    if category is None and not is_event:
+        return None
+
+    blocks = html_to_blocks(job.get("descriptionHtml", ""))
+    plain_text = " ".join(text for text, _is_bullet in blocks)
+    description, requirements = bucket_blocks(blocks)
+
+    comp = job.get("compensation") or {}
+    pay = (comp.get("scrapeableCompensationSalarySummary")
+           or comp.get("compensationTierSummary") or "")
+    pay = pay or extract_pay(plain_text)
+
+    location = re.sub(r"\s+", " ", job.get("location") or "").strip()
+    return build_row(
+        role=title,
+        company=company,
+        job_type="Event" if is_event else classify_type(title),
+        category=category or "Quant Event",
+        women_focused=is_women_focused(title, plain_text),
+        pay=pay,
+        location=location,
+        description=description,
+        requirements=requirements,
+        source_url=job.get("jobUrl", ""),
+        date_posted=ashby_posted_date(job),
+    )
+
+
+def title_filter(company, title):
+    """Title-only keep/drop decision, shared by every adapter. Returns
+    (category, is_event), or None if the posting should be dropped. Custom
+    sites use this *before* fetching a detail page so we only make requests
+    for postings we'd keep."""
+    if is_excluded_title(title):
+        return None
+    is_event = is_event_title(title)
+    category = classify_category(title, company_type=COMPANY_TYPES.get(company, DEFAULT_COMPANY_TYPE))
+    if category is None and not is_event:
+        return None
+    return category, is_event
+
+
+def process_custom_job(company, stub, detail, category, is_event):
+    """Build a row from a custom-site listing stub + its detail page, using
+    the same heading heuristic as Greenhouse's single-blob descriptions."""
+    title = stub["title"]
+    blocks = html_to_blocks(detail.get("html", ""))
+    plain_text = " ".join(text for text, _is_bullet in blocks)
+    description, requirements = bucket_blocks(blocks)
+    location = re.sub(r"\s+", " ", detail.get("location") or stub.get("location") or "").strip()
+    return build_row(
+        role=title,
+        company=company,
+        job_type="Event" if is_event else classify_type(title),
+        category=category or "Quant Event",
+        women_focused=is_women_focused(title, plain_text),
+        pay=extract_pay(plain_text),
+        location=location,
+        description=description,
+        requirements=requirements,
+        source_url=stub["url"],
+        date_posted=detail.get("date_posted", ""),
+    )
+
+
 # ---------------------------------------------------------- women programs
 
 def scrape_program_page(name, url):
@@ -471,6 +568,46 @@ def collect_jobs(include_programs=True, delay=0.4):
                 rows.append(row)
                 kept += 1
         log(f"  {kept}/{len(jobs)} postings matched quant categories")
+        time.sleep(delay)
+
+    for company, token in ASHBY_BOARDS:
+        log(f"Fetching Ashby board: {company} ({token})")
+        try:
+            jobs = fetch_ashby_jobs(token)
+        except requests.RequestException as exc:
+            log(f"  request failed: {exc}")
+            continue
+        kept = 0
+        for job in jobs:
+            row = process_ashby_job(company, job)
+            if row:
+                rows.append(row)
+                kept += 1
+        log(f"  {kept}/{len(jobs)} postings matched quant categories")
+        time.sleep(delay)
+
+    for company, key in CUSTOM_SITES:
+        log(f"Fetching custom career site: {company} ({key})")
+        list_fn, detail_fn = CUSTOM_ADAPTERS[key]
+        try:
+            stubs = list_fn(delay)
+        except requests.RequestException as exc:
+            log(f"  request failed: {exc}")
+            continue
+        kept = 0
+        for stub in stubs:
+            verdict = title_filter(company, stub["title"])
+            if verdict is None:
+                continue
+            try:
+                detail = detail_fn(stub["url"])
+            except requests.RequestException as exc:
+                log(f"  detail failed for {stub['url']}: {exc}")
+                continue
+            rows.append(process_custom_job(company, stub, detail, *verdict))
+            kept += 1
+            time.sleep(delay)
+        log(f"  {kept}/{len(stubs)} postings matched quant categories")
         time.sleep(delay)
 
     if include_programs:
