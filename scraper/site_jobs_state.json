@@ -2484,24 +2484,6 @@
     "slug": "qube-research-technologies-quantitative-developer-production-0a82c696"
   },
   {
-    "role": "Software Engineer",
-    "company": "Optiver",
-    "company_type": "Proprietary Trading Firms",
-    "type": "Full-Time",
-    "category": "Quantitative Development",
-    "women_focused": "No",
-    "new_grad": "No",
-    "pay": "",
-    "location": "Austin, Texas, United States",
-    "description": "Optiver is looking for Software Engineers to join our High-Frequency Trading team in Austin. Our engineers work at the intersection of research-driven trading, machine learning, ultra-low-latency software and custom hardware to build fully automated trading systems operating across global markets. As a Software Engineer, you'll work directly with traders, researchers and hardware engineers to solve complex technical challenges, develop new trading strategies and build the systems that bring them to production. Our teams own problems end to end, from data ingestion, feature generation and simulation through to high-performance C++ and FPGA-based execution. We're continuing to expand into new markets, products and strategies, creating opportunities to build new systems, influence technical direction and see your work directly impact live trading across the world. Partner closely with traders and researchers to develop and improve research-driven, machine learning-based trading strategies. Build and optimize trading infrastructure across the full lifecycle, from data ingestion, feature generation and simulation through to production execution. Solve challenging performance problems across ultra-low-latency C++, software architecture and FPGA-based trading systems. Design and develop scalable research infrastructure that enables rapid experimentation, backtesting and deployment of new strategies. Push frequent, impactful code changes into production, with direct visibility into their performance in live markets. Contribute to the technical direction of our trading systems as we expand into new markets, products and strategies. Develop a deep understanding of market microstructure, trading and exchange behavior.",
-    "requirements": "Strong engineering instincts and a deep understanding of computer science fundamentals. | C++ experience preferred, ideally in performance-critical systems such as low-latency trading, market data processing, execution systems or simulation frameworks. | An interest in solving complex performance challenges, whether through software optimization, systems design or hardware/software integration. | Innovative, out-of-the-box thinking grounded in real-world pragmatism. | A desire to continuously improve, learn and solve challenging problems in a rapidly evolving environment. | Readiness to take ownership, influence technical direction and uphold high engineering standards. | Experience with Python, Linux, distributed systems or machine learning infrastructure is a plus.",
-    "source_url": "https://www.optiver.com/join-us/jobs/8925970002/?gh_jid=8925970002",
-    "date_posted": "2026-10-30",
-    "date_scraped": "2027-01-01",
-    "first_seen": "2026-12-30",
-    "slug": "optiver-software-engineer-74ecabb3"
-  },
-  {
     "role": "Data Engineer - BDA",
     "company": "Qube Research & Technologies",
     "company_type": "Quantitative Hedge Funds",
@@ -6280,24 +6262,6 @@
     "date_scraped": "2027-01-01",
     "first_seen": "2026-12-30",
     "slug": "optiver-software-engineer-equities-etfs-58b9745a"
-  },
-  {
-    "role": "Senior Software Engineer C++",
-    "company": "Optiver",
-    "company_type": "Proprietary Trading Firms",
-    "type": "Full-Time",
-    "category": "Quantitative Development",
-    "women_focused": "No",
-    "new_grad": "No",
-    "pay": "",
-    "location": "Austin, Texas, United States",
-    "description": "Optiver is looking for Senior Software Engineers to join our High-Frequency Trading (HFT) team in Austin, TX. Our HFT team is comprised of software engineers and researchers who design, improve and execute fully automated trading strategies using machine learning. As a senior engineer, you\u2019ll lead complex technical projects, help shape the direction of our trading infrastructure, and work closely with teams to share knowledge and drive technical progress. Our software engineers work on some of the most challenging algorithmic problems in the world. The team owns the problem end to end, from data to simulation to the execution of orders in production. The system is built to be robust, enabling research at scale while running complex machine learning models with low latency across thousands of financial instruments.",
-    "requirements": "Experience leading large scale projects | Solid engineering instincts and a deep understanding of computer science fundamentals | Strong expertise in C++ is strongly preferred; experience with C, Python, or Linux is a plus | 2+ years preferred of C++ experience in low-latency systems like market data ingestion, order routing, execution performance, or simulation frameworks | Innovative, out-of-the-box thinking grounded in real-world pragmatism | Desire to continuously improve in a rapidly evolving environment | Readiness to set technical direction, promote engineering principles, and do the right thing",
-    "source_url": "https://www.optiver.com/join-us/jobs/8521309002/?gh_jid=8521309002",
-    "date_posted": "2026-04-23",
-    "date_scraped": "2027-01-01",
-    "first_seen": "2026-12-30",
-    "slug": "optiver-senior-software-engineer-c-47e4673e"
   },
   {
     "role": "Quantitative Trader",
